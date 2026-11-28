@@ -1,0 +1,17 @@
+familia,enfoque_1,enfoque_2,criterio,solo_1_acierta,solo_2_acierta,p,p_holm,significativo
+PI1,A (AQUSA),B (gptoss120b),bien_formada,0,2,0.5,1.0,False
+PI1,A (AQUSA),B (gptoss120b),atomica,6,16,0.052478790283203125,0.18200105558543428,False
+PI1,A (AQUSA),B (gptoss120b),minima,9,9,1.0,1.0,False
+PI1,A (AQUSA),B (gptoss120b),uniforme,18,7,0.04550026389635857,0.18200105558543428,False
+PI3,D1 (gptoss120b),B (gptoss120b),bien_formada,0,2,0.5,1.0,False
+PI3,D1 (gptoss120b),B (gptoss120b),atomica,6,16,0.052478790283203125,0.5247879028320312,False
+PI3,D1 (gptoss120b),B (gptoss120b),minima,9,9,1.0,1.0,False
+PI3,D1 (gptoss120b),B (gptoss120b),uniforme,18,7,0.04550026389635857,0.5005029028599443,False
+PI3,D2 (gptoss120b),B (gptoss120b),bien_formada,0,1,1.0,1.0,False
+PI3,D2 (gptoss120b),B (gptoss120b),atomica,6,14,0.11531829833984375,1.0,False
+PI3,D2 (gptoss120b),B (gptoss120b),minima,9,7,0.803619384765625,1.0,False
+PI3,D2 (gptoss120b),B (gptoss120b),uniforme,17,4,0.007197380065917969,0.08636856079101562,False
+PI3,D2 (gptoss120b),A (AQUSA),bien_formada,1,0,1.0,1.0,False
+PI3,D2 (gptoss120b),A (AQUSA),atomica,2,0,0.5,1.0,False
+PI3,D2 (gptoss120b),A (AQUSA),minima,2,0,0.5,1.0,False
+PI3,D2 (gptoss120b),A (AQUSA),uniforme,3,1,0.625,1.0,False

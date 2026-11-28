@@ -1,0 +1,2 @@
+modelo,enfoque,llamadas,errores,respuestas_invalidas,tokens_entrada,tokens_salida,tokens_razonamiento,costo_equivalente_usd,costo_real_usd,latencia_media_s
+gptoss120b,B,95,5,1,72457.0,11235.0,20276.0,0.029774000000000002,0.0,11.676263736263737

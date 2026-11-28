@@ -1,0 +1,30 @@
+As an OlderPerson, I want to receive information from ALFRED by speech technology.
+As an OlderPerson, I want to have clear instructions and service after sales that guide me if I have trouble in using ALFRED.
+As an OlderPerson, I want to have an ALFRED device that speaks very slowly and clearly.
+As an OlderPerson, I want to buy ALFRED for a low price.
+As an OlderPerson, I want to receive visual support, especially when looking at a list, map or agenda.
+As an OlderPerson, I want to have an ALFRED device that informs me about a low battery when leaving the house.
+As an OlderPerson, I want to have an AFLRED device that encourages its users for real interaction between humans and not only with ICT tools.
+As an OlderPerson, I want to have my data stored directly on the phone.
+As an OlderPerson, I want to receive support to use the public transport.
+As an OlderPerson, I want to use ALFRED for touristic walks and indications with explanations on historical and cultural sights.
+As an OlderPerson, I want to be able to see whether I already have taken my pills, so that I can avoid an overdose.
+As an OlderPerson, I want to have ALFRED to detect falls and send an emergency to a specific contact.
+As an OlderPerson, I want to have ALFRED to initiate questions, but it should be in the domains of my interest such as cinema, exhibitions, cooking.
+As an OlderPerson, I want to use ALFRED to maintain my contact list in my phone.
+As an OlderPerson, I want to use ALFRED to manage my agenda.
+As a SocialCaregiver, I want ALFRED to remind me of the things I need to bring to the person I care for.
+As an OlderPerson, I want to use ALFRED to help me navigate despite my mild cognitive impairments.
+As an OlderPerson, I want to be able to pay for small amounts.
+As an OlderPerson, I want to have ALFRED to enable me to have face to face contacts as well, so that I do not just have virtual contacts over ALFRED.
+As an OlderPerson, I want to have the wearables with integrated sensors to look good and not to be stigmatizing.
+As an OlderPerson, I want to have the ALFRED shirt has to be non stigmatizing.
+As a MedicalCaregiver, I want to have ALFRED to be able to determine the user's heart rate.
+As an OlderPerson, I want to do guided exercises with ALFRED and ALFRED should also use sensors to capture health data while I am doing exercises.
+As an OlderPerson, I want to games that require the combination of mental and physical exercise, such as opposing motion exercises of the arms and legs.
+As a developer, I want to have the accounting to be as simple and clear as Possible.
+As a developer, I want to enable customers to provide feedback about my App and need an easy way to watch this feedback.
+As a developer, I want to have an easy way to manage the pricing modality of my Apps.
+As a developer, I want to know the fees the provider of the market place charges for using the platform.
+As a developer, I want to be able to design my App on my own - though there will be a few rules I have to stand to.
+As a developer, I want to have the API components to be on a high level so that I don’t have to deal with their details.

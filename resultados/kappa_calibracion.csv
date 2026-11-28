@@ -1,0 +1,8 @@
+criterio,n,acuerdo_pct,kappa,defectos_A,defectos_B
+bien_formada,30,93.3,0.0,2,0
+atomica,30,73.3,0.375,12,4
+minima,30,80.0,0.471,10,4
+conceptualmente_correcta,30,86.7,0.714,12,10
+orientada_problema,30,93.3,0.851,11,9
+no_ambigua,30,66.7,0.254,27,17
+uniforme,30,96.7,0.889,5,6

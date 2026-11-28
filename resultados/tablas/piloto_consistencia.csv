@@ -1,0 +1,8 @@
+modelo,enfoque,criterio,historias,repeticiones,coincidencia_pct,kappa_fleiss
+gptoss120b,B,bien_formada,30,3,93.3,0.3103448275862068
+gptoss120b,B,atomica,30,3,83.3,0.6785714285714287
+gptoss120b,B,minima,30,3,80.0,0.6676923076923075
+gptoss120b,B,conceptualmente_correcta,30,3,80.0,0.4924812030075186
+gptoss120b,B,orientada_problema,30,3,66.7,0.5555555555555551
+gptoss120b,B,no_ambigua,30,3,90.0,0.866600790513834
+gptoss120b,B,uniforme,30,3,80.0,0.7000000000000001

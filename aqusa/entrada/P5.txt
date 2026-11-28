@@ -1,0 +1,25 @@
+As an archivist, I want to mark individual files as restricted, so that they don't get shared by mistake.
+As an archivist, I want to restrict a group of files from view.
+As an archivist, I want to redact information in digital files for a period of time, so that I can provide access to non-sensitive portions of a record.
+As an assistant archivist, I want to upload and tag staff generated working papers, so that staff and researchers are able to easily access them.
+As an archivist, I want to automatically assign unique identifiers to material I scan, so that I avoid potential errors.
+As a researcher, I want to generate structured citation data, so that so I can cite a file in a publication.
+As a researcher, I want to share a link to a file on social media, so that so I can show other people an interesting thing I found.
+As a researcher, I want to share reports I've written, so that it is available to staff and researchers.
+As a researcher, I want to locate photographs and documents that I can share on social media.
+As a researcher, I want to stream audio and video files in my web browser.
+As a researcher, I want to search all files by keyword.
+As a researcher, I want to search by keyword, so that I can learn what already exists digitally and avoid placing additional duplication requests.
+As a researcher, I want to browse through files in a collection.
+As an archivist, I want to browse through files in a collection.
+As an archivist, I want to search by tag, so that it makes finding particular photographs easier.
+As an archivist, I want to access the digital files on the X-drive, so that I can use them.
+As an archivist, I want to have electronic versions of the collection files available for staff use, so that I increase accessibility and I do not lose the original files.
+As a researcher, I want to be able to search across photo collection images, so that I can prepare presentations.
+As a researcher, I want to access digitized archival materials without mediation, so that I can decide what, I want to look at.
+As a researcher, I want to keyword search across all of an RF program officer's scanned diaries, rather than having to search each scanned diary segment separately, so that I can more efficiently locate diary entries relevant to my research.
+As an archivist, I want to search images by people represented in them.
+As an archivist, I want to search images by rights.
+As an archivist, I want to search individual material types.
+As an administrator, I want to create user groups, so that I can control user permissions.
+As an administrator, I want to allow users to log in using Active Directory credentials, so that I don't have to manage another set of usernames and passwords.

@@ -1,0 +1,25 @@
+As a collection curator, I want to see the scheduled records deletion date be displayed on the item and component pages.
+As a repository manager, I want to be able t run a report periodically showing the storage consumed by each financial contact.
+As a developer, I want to determine if we can use the in-built Fedora 4 event audit services.
+As a repository manager, I want to specify the remote replication policy for each collection.
+As a repoadmin, I want to have Symplectic Elements bidirectionally communicate and integrate with DDR, which provide a Fedora Connector and Emory is using a hidden Fedora instance that Hydra collects objects for.
+As a collection curator, I want to create deposit forms specific to the collection.
+As a DigitalRecords Archivist, I want to have a method to add and remove multiple people to deposit groups in specific collections, to set a date that the deposit window closes, and to have these permissions conferred on these depositors should pick up on the collection's default permission.
+As a DigitalRecords Archivist, I want to have a method to add and remove individual people from deposit groups.
+As a collection curator, I want to move items from one collection to another.
+As a repoadmin, I want to expose repository contents via OAI-PMH.
+As a batch submitter, I want to provide my data and metadata in a simple, documented format to the repository staff for ingest.
+As a repoadmin, I want to continue to provide access to the repository in the event that the server fails.
+As a repoadmin, I want to provide a Linked Data interface to the repository.
+As a collection curator, I want to have metadata changes made to items with repository-assigned DOIs to be propagated to the EZID.
+As a collection curator, I want to canonically identify authors and creators of my items by unique identifier, so that it's easier to view all of the works by that person together.
+As a collection curator, I want to see the referers for visitors who use resolver-abstracted links to reach my items.
+As a batch submitter, I want to access documentation describing the folder ingest process.
+As a collection curator, I want to create groups of users to manage permissions in the repository in an easy way.
+As a collection curator, I want to restrict access to my collection or items to Duke IP addresses.
+As a collection curator, I want users to contact me directly from the repository to request access to restricted objects.
+As a superuser, I want to enter and exit the superuser scope.
+As a collection curator I want to change permissions on one or more items simultaneously.
+As a repository manager, I want to view available versions of an object and restore a version from the staff interface.
+As a non-Duke researcher, I want to describe my team and mine's objects in the repository after they've been deposited if we've been assigned permission to edit metadata.
+As a faculty member, I want to go to my repository dashboard to manage members of my classes, grant submit permissions by pasting in a list of NetIDs, see confirmation that DDR recognizes the NetIDs, ability to manually remove permissions, ability to set begin and end dates for a submission window, and a have a status screen to clearly illustrate who has and hasn't submitted.

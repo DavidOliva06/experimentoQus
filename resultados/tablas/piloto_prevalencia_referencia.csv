@@ -1,0 +1,8 @@
+criterio,defectos,pct
+bien_formada,1,3.3
+atomica,5,16.7
+minima,5,16.7
+conceptualmente_correcta,9,30.0
+orientada_problema,9,30.0
+no_ambigua,24,80.0
+uniforme,6,20.0
